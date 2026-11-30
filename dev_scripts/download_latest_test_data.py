@@ -18,7 +18,7 @@ from typing import Final
 import requests
 from icontract import require
 
-_REPO: Final[str] = "aas-core-works/aas-core-testdatagen"
+_REPO: Final[str] = "eclipse-aascw/aas-core-testdatagen"
 
 
 def _get_latest_version() -> str:

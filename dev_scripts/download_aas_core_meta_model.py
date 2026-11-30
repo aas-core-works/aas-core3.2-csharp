@@ -13,7 +13,7 @@ from typing import Dict, Union
 import requests
 
 GITHUB_API = "https://api.github.com"
-OWNER = "aas-core-works"
+OWNER = "eclipse-aascw"
 REPO = "aas-core-meta"
 REF = "main"
 FILEPATH = "aas_core_meta/v3_2.py"
