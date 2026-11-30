@@ -255,7 +255,7 @@ Additionally, we want to prevent bugs in many settings where the enhancement fac
 
 Please let us know by [creating an issue] if you need re-wraps to be allowed, and please tell us more about your particular scenario.
 
-[create an issue]: https://github.com/aas-core-works/aas-core3.2-csharp/issues/new
+[create an issue]: https://github.com/eclipse-aascw/aas-core3.2-csharp/issues/new
 
 ## Separating Enhancing from Unwrapping
 

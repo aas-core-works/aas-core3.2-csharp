@@ -36,8 +36,8 @@ There are multiple reasons:
 
 [this StackExchange]: https://skeptics.stackexchange.com/questions/19836/has-phil-karlton-ever-said-there-are-only-two-hard-things-in-computer-science
 [System.Collections.HashTable]: https://docs.microsoft.com/en-us/dotnet/api/system.collections.hashtable
-[aas-core-meta]: https://github.com/aas-core-works/aas-core-meta/
-[aas-core-codegen]: https://github.com/aas-core-works/aas-core-codegen/
+[aas-core-meta]: https://github.com/eclipse-aascw/aas-core-meta/
+[aas-core-codegen]: https://github.com/eclipse-aascw/aas-core-codegen/
 
 We therefore leave indexing (and syncing of the indices) to the user instead of pre-maturely providing a basic index on one of the features.
 
@@ -65,7 +65,7 @@ As we did not want to prejudice the SDK for a particular application domain, we 
 We indeed discussed a couple of concrete solutions, but failed to find a unifying approach which would satisfy multiple scenarios.
 Please [create an issue] if you would like to discuss this point further.
 
-[create an issue]: https://github.com/aas-core-works/aas-core3.2-csharp/issues/new/choose
+[create an issue]: https://github.com/eclipse-aascw/aas-core3.2-csharp/issues/new/choose
 
 ## Values as Strings
 
@@ -101,7 +101,7 @@ One important consequence of leaving out the registry is that some constraints i
 
 The full list of omitted constraints is available in [the code of aas-core-meta].
 
-[the code of aas-core-meta]: https://github.com/aas-core-works/aas-core-meta/blob/899add10ff71eca9dac421c3a171bb909c68cb2c/aas_core_meta/v3_1.py#L11
+[the code of aas-core-meta]: https://github.com/eclipse-aascw/aas-core-meta/blob/899add10ff71eca9dac421c3a171bb909c68cb2c/aas_core_meta/v3_1.py#L11
 
 ## Build Your Own Abstraction on Top
 

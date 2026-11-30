@@ -17,11 +17,11 @@ SPDX-License-Identifier: MIT
     <Description>
         An SDK for manipulating, verifying and de/serializing Asset Administration Shells.
     </Description>
-    <RepositoryUrl>https://github.com/aas-core-works/aas-core3.2-csharp.git</RepositoryUrl>
+    <RepositoryUrl>https://github.com/eclipse-aascw/aas-core3.2-csharp.git</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <Copyright>Copyright (c) 2026 Marko Ristin</Copyright>
-    <PackageLicenseUrl>https://raw.githubusercontent.com/aas-core-works/aas-core3.2-csharp/main/LICENSE</PackageLicenseUrl>
-    <PackageProjectUrl>https://github.com/aas-core-works/aas-core3.2-csharp</PackageProjectUrl>
+    <PackageLicenseUrl>https://raw.githubusercontent.com/eclipse-aascw/aas-core3.2-csharp/main/LICENSE</PackageLicenseUrl>
+    <PackageProjectUrl>https://github.com/eclipse-aascw/aas-core3.2-csharp</PackageProjectUrl>
     <PackageTags>aas;asset administration shell;iiot;industry internet of things;industrie 4.0;i4.0</PackageTags>
   </PropertyGroup>
 </Project>

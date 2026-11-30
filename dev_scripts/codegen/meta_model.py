@@ -1,14 +1,14 @@
-# SPDX-FileCopyrightText: 2026 aas-core3.2-csharp AUTHORS
+# Downloaded from: https://raw.githubusercontent.com/eclipse-aascw/aas-core-meta/feab6a1c7047e4b05f636c1fa16dfe5d3469b661/aas_core_meta/v3_2.py
+# SPDX-FileCopyrightText: 2024 aas-core-meta AUTHORS
 #
 # SPDX-License-Identifier: MIT
 
-# Downloaded from: https://raw.githubusercontent.com/aas-core-works/aas-core-meta/e95dbae9697e18b342a13af24f4e5936688088fe/aas_core_meta/v3_2.py
 """
 --- WORK IN PROGRESS ---
 Provide an implementation of the Asset Administration Shell (AAS) V3.2.
 
 The presented version of the Metamodel is related to the work of
-aas-core-works, which can be found here: https://github.com/aas-core-works.
+aas-core-works, which can be found here: https://github.com/eclipse-aascw.
 
 The presented content is neither related to the IDTA nor
 Plattform Industrie 4.0 and does not represent an official publication.
@@ -12371,4 +12371,4 @@ Logical_expression = Union[
 
 # endregion Part 2
 
-# Downloaded from: https://raw.githubusercontent.com/aas-core-works/aas-core-meta/e95dbae9697e18b342a13af24f4e5936688088fe/aas_core_meta/v3_2.py
+# Downloaded from: https://raw.githubusercontent.com/eclipse-aascw/aas-core-meta/feab6a1c7047e4b05f636c1fa16dfe5d3469b661/aas_core_meta/v3_2.py

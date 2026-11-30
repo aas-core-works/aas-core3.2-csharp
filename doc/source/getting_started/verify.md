@@ -135,4 +135,4 @@ Verifying the constraints with external dependencies is out-of-scope of our SDK,
 However, all the constraints which need no external dependency are verified.
 For a full list of exception, consult the [aas-core-meta description of the meta-model] which this SDK has been generated after.
 
-[aas-core-meta description of the meta-model]: https://github.com/aas-core-works/aas-core-meta/blob/899add10ff71eca9dac421c3a171bb909c68cb2c/aas_core_meta/v3_1.py#L11
+[aas-core-meta description of the meta-model]: https://github.com/eclipse-aascw/aas-core-meta/blob/899add10ff71eca9dac421c3a171bb909c68cb2c/aas_core_meta/v3_1.py#L11

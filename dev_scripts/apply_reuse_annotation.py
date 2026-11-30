@@ -11,7 +11,7 @@ import sys
 
 _LICENSE = "MIT"
 
-_COPYRIGHT = "2026 aas-core3.2-csharp AUTHORS"
+_COPYRIGHT = "aas-core3.2-csharp AUTHORS"
 
 
 def main() -> int:
@@ -29,6 +29,8 @@ def main() -> int:
             "-m",
             "reuse",
             "annotate",
+            "--year",
+            "2026",
             "--copyright",
             _COPYRIGHT,
             "--license",
